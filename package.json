@@ -1,0 +1,8 @@
+{
+  "name": "slugify-cli-8537",
+  "version": "0.1.0",
+  "description": "Command-line slug generator with transliteration and custom separators.",
+  "type": "module",
+  "bin": { "slugify-cli-8537": "cli.js" },
+  "license": "MIT"
+}
